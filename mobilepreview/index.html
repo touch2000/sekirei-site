@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MobilePreview サポート</title>
+<meta name="description" content="Edge（WebView2）エンジンを使って、Webサイトのスマホ表示を手軽に2画面で比較・確認できる Windows アプリ「MobilePreview」のサポートページです。">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="icon.png" alt="">
+    <div>
+      <h1>MobilePreview</h1>
+      <p>Android と iPhone を並べて確認できる、スマホ表示プレビューブラウザ（Windows）</p>
+    </div>
+  </header>
+  <nav>
+    <a href="#download">入手</a>
+    <a href="#usage">使い方</a>
+    <a href="#devices">対応端末・機能</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#contact">お問い合わせ</a>
+    <a href="privacy.html">プライバシーポリシー</a>
+  </nav>
+
+  <section>
+    <h2>MobilePreview とは</h2>
+    <p>Web サイトのスマートフォン・タブレット表示を手軽に確認するための Windows アプリです。普段使っているブラウザの開発者ツールを毎回開いたり、実機を持ち替えたりしなくても、起動した瞬間から Android と iPhone の 2 画面を並べて表示・比較できます。</p>
+    <ul>
+      <li>起動時は 2 画面比較（左：Android / 右：iPhone）。1 画面表示への切り替えにも対応</li>
+      <li>プルダウンで端末サイズとユーザーエージェント（UA）・タッチ操作を自動で切り替え</li>
+      <li>UA の手動固定（iPhone 固定 / Android 固定 / PC 表示）も可能</li>
+      <li>片方でリンクをクリックすると、もう片方も同じページへ移動する「リンク連動」（ON/OFF 可）</li>
+      <li>画面に収まる自動縮小、縦横回転、キャッシュを消去して再読み込み、ブックマーク、PNG スクリーンショット保存</li>
+    </ul>
+    <p>Microsoft Edge と同じ WebView2 エンジンを使用しています。設定やブックマークはこのパソコンの中だけに保存し、外部には送信しません。</p>
+  </section>
+
+  <section id="download">
+    <h2>入手</h2>
+    <p>Microsoft Store から入手できます（公開準備中・価格 100 円）。新しい版が出ると自動で更新されます。</p>
+    <p>対応：Windows 10（バージョン 1809 以降）・11（64 ビット）。実行に必要な .NET 環境は同梱しています。</p>
+  </section>
+
+  <section id="usage">
+    <h2>使い方</h2>
+    <ol>
+      <li>上部の URL 欄に確認したいサイトの URL（例：<code>https://example.com</code> や <code>localhost:3000</code>）を入力して Enter（または「開く」）を押します。</li>
+      <li>左右それぞれの端末プルダウンから確認したい機種を選びます。縦／横の向きや倍率も切り替えられます。</li>
+      <li>「🔗 リンク連動」が ON のときは、片方の画面でリンクを押すともう片方も同じページを開きます。別々のページを見たいときは OFF にしてください。</li>
+      <li>CSS などの更新を確認したいときは「キャッシュ消去↻」、画像を残したいときは「📷 スクショ」を押します。</li>
+    </ol>
+  </section>
+
+  <section id="devices">
+    <h2>プリセット端末・機能</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>種類</th><th>プリセット例</th></tr>
+        <tr><td>Android</td><td>Android 標準（360×800）、Pixel 8（412×915）、Galaxy S24（360×780）、Android タブレット（800×1280）</td></tr>
+        <tr><td>iPhone / iPad</td><td>iPhone 16 / 15（393×852）、iPhone 16 Pro Max（440×956）、iPhone SE（375×667）、iPad mini（768×1024）</td></tr>
+        <tr><td>その他</td><td>PC 標準（1280×800）、カスタムサイズ（幅・高さを自由に入力）</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>よくある質問</h2>
+
+    <h3>実機の Safari（iOS）とまったく同じ描画になりますか？</h3>
+    <p>Windows 上の Edge（WebView2 / Chromium）エンジンを使用して、画面サイズ・ユーザーエージェント・タッチ操作をエミュレーションしています。レスポンシブレイアウトやスマホ向け表示の切り替え確認には十分活用できますが、iOS Safari 固有の細かな描画や挙動については最終確認を実機で行うことをおすすめします。</p>
+
+    <h3>ローカルの HTML ファイルや開発サーバー（localhost）は開けますか？</h3>
+    <p>はい。<code>localhost:3000</code> などの開発用 URL や、パソコン内の HTML ファイルパス（<code>C:\...</code>）を URL 欄に入力して開けます。</p>
+
+    <h3>設定やブックマークはどこに保存されますか？</h3>
+    <p>お使いのパソコン内のユーザーフォルダ（<code>%LOCALAPPDATA%\MobilePreview</code>）にだけ保存されます。</p>
+  </section>
+
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <p>不具合のご報告やご要望は、メールでお知らせください。</p>
+    <p><a href="mailto:appyokohama@broad-saito-5368.fool.jp">appyokohama@broad-saito-5368.fool.jp</a></p>
+    <p class="note">お使いの Windows のバージョン、アプリのバージョン（右上の「?」ボタンで確認できます）、どの操作で起きたかを書き添えていただけると助かります。</p>
+  </section>
+
+  <footer>© 2026 Tatsuya Tsutsumi</footer>
+</div>
+</body>
+</html>
